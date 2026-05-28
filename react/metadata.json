@@ -1,0 +1,5 @@
+{
+  "name": "Spectrum Sentinel",
+  "description": "A web-based application for a telecommunication regulator to manage Cellular Telecommunication Licenses (CTL) and Public Radio Station Licenses (PRSL). The application supports CRUD operations, fee adjustments, license comparison, reporting, and geographical mapping of licenses.",
+  "requestFramePermissions": []
+}
